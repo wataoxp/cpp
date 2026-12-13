@@ -180,9 +180,6 @@ uint32_t* TIM::GetCCxRegAddr(uint32_t Channel)
 	return CCRxReg;
 }
 
-/***************************************************/
-/* TIM_InputStructを使用した形に書き換えてテストしてくれ   */
-
 uint32_t TIM::ConfigInput(uint32_t Channel,uint32_t Polarity)
 {
 	// G0シリーズではTI2までしか機能しない？
